@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card sunny" id="card">
+  <div class="search">
+    <input type="search" id="cityInput" placeholder="Search city">
+    <div class="searchicon" onclick="searchWeather()">
+      <img src="assets/search.png">
+    </div>
+  </div>
+
+  <img id="weatherIcon" width="150">
+  <div class="temp" id="temp"></div>
+  <div class="city" id="city"></div>
+
+  <div class="more">
+    <div>
+      <img src="assets/humidity.png">
+      <div>
+        <div id="humidity"></div>
+        <small>Humidity</small>
+      </div>
+    </div>
+
+    <div>
+      <img src="assets/wind.png">
+      <div>
+        <div id="wind"></div>
+        <small>Wind Speed</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+<script src="index.js"></script>
+</html>
